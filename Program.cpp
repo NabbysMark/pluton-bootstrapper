@@ -3,9 +3,9 @@
 #include "util/Console.h"
 #include "util/FileUtil.h"
 #include "ui/ProgressWindow.h"
-#include "app/Protocol.h"
+#include "util/Protocol.h"
 #include "util/StringUtil.h"
-#include "app/VersionControl.h"
+#include "util/VersionControl.h"
 #include <process.h>
 #include <shellapi.h>
 
