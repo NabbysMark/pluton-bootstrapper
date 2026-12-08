@@ -1,0 +1,6 @@
+#ifndef PLUTON_RESOURCE_H
+#define PLUTON_RESOURCE_H
+
+#define IDI_APPICON 101
+
+#endif
